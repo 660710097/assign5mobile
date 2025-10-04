@@ -1,0 +1,14 @@
+{
+  "products": [
+    {
+      "name": "Samsung S25 Ultra",
+      "price": 509,
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "name": "iphone",
+      "price": 3000
+    }
+  ]
+}
